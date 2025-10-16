@@ -1,0 +1,22 @@
+<h1>Buscar Filme</h1>
+<input type="text" value="Buscar" #movie/>
+<button type="submit" (click)="buscar(movie.value)">Buscar</button>
+
+@if(filme){
+    <div>
+        <p><strong>{{filme.Title}}</strong></p>
+        <p><strong>{{filme.Year}}</strong></p>
+        <p><strong>{{filme.Rated}}</strong></p>
+        <p><strong>{{filme.Released}}</strong></p>
+        <p><strong>{{filme.Runtime}}</strong></p>
+        <p><strong>{{filme.Genre}}</strong></p>
+        <p><strong>{{filme.Director}}</strong></p>
+        <p><strong>{{filme.Writer}}</strong></p>
+        <p><strong>{{filme.Actors}}</strong></p>
+        <p><strong>{{filme.Plot}}</strong></p>
+        <p><strong>{{filme.Language}}</strong></p>
+        <p><strong>{{filme.Country}}</strong></p>
+        <p><strong>{{filme.Awards}}</strong></p>
+        <p><img [src]="filme.Poster" alt=""></p>
+    </div>
+}

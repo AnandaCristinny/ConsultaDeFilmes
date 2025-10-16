@@ -1,0 +1,22 @@
+<h1>Lista de Filmes</h1>
+<input type="text" value="Buscar" #lst/>
+<button type="submit" (click)="lista(lst.value)">Buscar Lista</button>
+
+@for(lst of filmes; track lst.Search){
+    <div>
+        <p><strong>{{lst.Title}}</strong></p>
+        <p><strong>{{lst.Year}}</strong></p>
+        <p><strong>{{lst.Rated}}</strong></p>
+        <p><strong>{{lst.Released}}</strong></p>
+        <p><strong>{{lst.Runtime}}</strong></p>
+        <p><strong>{{lst.Genre}}</strong></p>
+        <p><strong>{{lst.Director}}</strong></p>
+        <p><strong>{{lst.Writer}}</strong></p>
+        <p><strong>{{lst.Actors}}</strong></p>
+        <p><strong>{{lst.Plot}}</strong></p>
+        <p><strong>{{lst.Language}}</strong></p>
+        <p><strong>{{lst.Country}}</strong></p>
+        <p><strong>{{lst.Awards}}</strong></p>
+        <p><img [src]="lst.Poster" alt=""></p>
+    </div>
+}
